@@ -239,7 +239,6 @@ const ActivityFeed: React.FC<ActivityFeedProps> = ({ collapsed }) => {
                         {activity.tags.map((tag, index) => (
                           <Tag 
                             key={index} 
-                            size="small" 
                             color={index === 0 ? 'blue' : 'green'}
                             className="text-xs"
                           >

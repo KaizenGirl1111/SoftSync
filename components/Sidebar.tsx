@@ -1,7 +1,7 @@
 'use client'
 
 import React from 'react';
-import { Layout, Menu, Badge, Divider } from 'antd';
+import { Layout, Menu, Badge, Divider, MenuProps } from 'antd';
 import {
   HomeOutlined,
   BellOutlined,
@@ -36,7 +36,7 @@ interface SidebarProps {
 }
 
 const Sidebar: React.FC<SidebarProps> = ({ collapsed, onCollapse }) => {
-  const menuItems = [
+  const menuItems: MenuProps['items'] = [
     {
       key: 'dashboard',
       icon: <Home className="w-4 h-4" />,
